@@ -22,6 +22,6 @@ The following table presents additional supported attributes.
 ##### Example &ndash; Replacing Textarea Elements with Given Class Name 
 
 ```
-<textarea id="textarea_id" name="textarea_id" class="ckeditor">Sample text</textarea>
+<textarea id="foo" name="bar" class="ckeditor">Sample text</textarea>
 <ckeditor:replaceAll basePath="/ckeditor/" className="ckeditor/" />
 ```
