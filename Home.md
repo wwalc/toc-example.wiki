@@ -4,5 +4,5 @@ For an instruction read [[Quick Start Guide]].
 
 Useful Links:
 
-[[http://sdk.ckeditor.com CKEditor SDK]]
-[[http://docs.ckeditor.com CKEditor Documentation]]
+[CKEditor SDK](http://sdk.ckeditor.com)
+[CKEditor Documentation](http://docs.ckeditor.com)
