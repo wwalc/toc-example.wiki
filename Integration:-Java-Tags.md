@@ -10,9 +10,9 @@
 
 | Attribute     | Required      | Description  |
 | ------------- |:-------------:| -----:|
-| `basePath`      | Yes           |  |
-| `config`        | No            | |
-| `events`        | No            |  |
-| `globalEvents`  | No            |
-| `initialized`   | No            |
-| `timestamp`     | No            |   
+| `basePath`      | Yes           | Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. |
+| `config`        | No            | Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. |
+| `events`        | No            | Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. |
+| `globalEvents`  | No            | Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. |
+| `initialized`   | No            | Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. |
+| `timestamp`     | No            | Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. |
