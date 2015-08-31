@@ -24,6 +24,6 @@ Contains name of CSS class held by textarea elements which editor should replace
 ##### Example &ndash; Replacing Textarea Elements with Given Class Name 
 
 ```
-<textarea id="foo" name="bar" class="ckeditor">Sample text</textarea>
+<textarea id="editor1" name="editor1" class="ckeditor">Sample text</textarea>
 <ckeditor:replaceAll basePath="/ckeditor/" className="ckeditor/" />
 ```
