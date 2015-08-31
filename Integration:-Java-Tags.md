@@ -27,7 +27,7 @@ Write here more about basePath, e.g. what values can be set:
 * Relative
 * `${pageContext.servletContext.contextPath}`
 
-#### Example
+##### Example
 
 ```
 <ckeditor:replace replace="textarea_id" basePath="/ckeditor/" />
