@@ -2,6 +2,12 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor i
 
 ## Tag Attributes
 
+`ckeditor:replaceAll` supports all [[Common Tag Attributes|Integration:-Java-Tags#tag-attributes]].
 
+The following table presents additional attributes which can be used in `ckeditor:replaceAll`.
 
-`ckeditor:replaceAll` supports also all [[Common Tag Attributes|Integration:-Java-Tags#tag-attributes]].
+| Attribute     | Required      | Description  |
+| ------------- |:-------------:| -----:|
+| [`className`](#className)      | **Yes**           | Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. |
+
+### className
