@@ -2,3 +2,4 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor i
 
 [Foo Bar](wiki/Integration: Java Tags)
 [Integration:-Java-Tags]
+[[Integration:-Java-Tags]]
