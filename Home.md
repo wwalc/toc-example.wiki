@@ -6,4 +6,4 @@ For an instruction read [[Quick Start Guide]].
 
  * [CKEditor SDK](http://sdk.ckeditor.com)
  * [CKEditor Documentation](http://docs.ckeditor.com)
- * [CKEditor at StackOverflow](http://stackoverflow.com/questions/tagged/ckeditor)
+ * [CKEditor at Stack Overflow](http://stackoverflow.com/questions/tagged/ckeditor)
