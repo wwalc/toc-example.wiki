@@ -2,7 +2,8 @@ CKEditor for Java integration allows you to create CKEditor instances in your Ja
 
 For an instruction read [[Quick Start Guide]].
 
-Useful Links:
+### Useful Links
 
-[CKEditor SDK](http://sdk.ckeditor.com)
-[CKEditor Documentation](http://docs.ckeditor.com)
+ * [CKEditor SDK](http://sdk.ckeditor.com)
+ * [CKEditor Documentation](http://docs.ckeditor.com)
+ * [CKEditor at StackOverflow](http://stackoverflow.com/questions/tagged/ckeditor)
