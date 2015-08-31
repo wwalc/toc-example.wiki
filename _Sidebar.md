@@ -1,4 +1,3 @@
-* [[Home]]
 * [[Quick Start Guide]]
 * [[Integration: CKEditor Object]]
 * [[Integration: Java Tags]]
