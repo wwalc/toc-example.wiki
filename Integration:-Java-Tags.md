@@ -8,6 +8,8 @@
 
 ## Tag Attributes
 
+The following table presents attributes which can be used in all tags.
+
 | Attribute     | Required      | Description  |
 | ------------- |:-------------:| -----:|
 | `basePath`      | **Yes**           | Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. |
