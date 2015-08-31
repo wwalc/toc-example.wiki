@@ -19,6 +19,8 @@ The following table presents additional supported attributes.
 
 ### className
 
+Contains name of CSS class held by textareas which editor should replace.
+
 ##### Example &ndash; Replacing Textarea Elements with Given Class Name 
 
 ```
