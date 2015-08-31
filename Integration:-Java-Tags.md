@@ -18,3 +18,27 @@ The following table presents attributes which can be used in all tags.
 | `globalEvents`  | No            | Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. |
 | `initialized`   | No            | Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. |
 | `timestamp`     | No            | Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. |
+
+### basePath
+
+Write here more about basePath, e.g. what values can be set:
+
+* Absolute URL
+* Relative
+* `${pageContext.servletContext.contextPath}`
+
+#### Example
+
+```
+<ckeditor:replace replace="textarea_id" basePath="/ckeditor/" />
+````
+
+### config
+
+### events
+
+### globalEvents
+
+### initialized
+
+### timestamp
