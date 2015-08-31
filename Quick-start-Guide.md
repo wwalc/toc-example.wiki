@@ -10,8 +10,8 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor i
 
 After you downloaded CKEditor and installed ckeditor-java-core you are ready to use CKEditor on your website. CKEditor for Java offers two ways of inserting CKEditor into page, follow links below for further instructions:
 
- * Using CKEditor Object
- * Using Java Tags
+ * [[Using CKEditor Object]]
+ * [[Using Java Tags]]
 
 
 
