@@ -1,6 +1,6 @@
 CKEditor for Java integration allows you to create CKEditor instances in your Java projects using Java.
 
-For an instruction read [[Quick Start Guide]].
+For an instruction on how to start using it read [[Quick Start Guide]].
 
 ### Useful Links
 
