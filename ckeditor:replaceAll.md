@@ -5,7 +5,7 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor i
 ```
 <textarea id="editor1" name="editor1">Sample text</textarea>
 <textarea id="editor2" name="editor2">Sample text</textarea>
-<ckeditor:replaceAll basePath="../ckeditor/" />
+<ckeditor:replaceAll basePath="/ckeditor/" />
 ```
 ## Tag Attributes
 
