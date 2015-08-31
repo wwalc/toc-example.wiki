@@ -8,6 +8,6 @@ The following table presents additional supported attributes.
 
 | Attribute     | Required      | Description  |
 | ------------- |:-------------:| -----:|
-| [`className`](#className)      | **Yes**           | Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. |
+| [`className`](#className)      | No           | Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. |
 
 ### className
